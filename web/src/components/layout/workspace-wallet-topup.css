@@ -1,0 +1,295 @@
+.wallet-topup {
+    min-height: 0;
+}
+.wallet-topup-groups {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+    padding: 0 4px 44px;
+    scrollbar-gutter: stable;
+}
+.wallet-market-intro {
+    padding: 30px 0 36px;
+    text-align: center;
+}
+.wallet-market-intro > span {
+    color: var(--meiye-logo, var(--product-accent-blue));
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+}
+.wallet-market-intro h2 {
+    margin: 12px 0;
+    font-size: clamp(28px, 3vw, 42px);
+    font-weight: 600;
+    letter-spacing: -0.045em;
+    line-height: 1.3;
+}
+.wallet-market-intro p {
+    color: var(--user-ink-muted);
+    font-size: 16px;
+}
+.wallet-topup-group + .wallet-topup-group {
+    margin-top: 48px;
+}
+.wallet-topup-group-head {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.wallet-topup-group-head > svg {
+    width: 24px;
+    height: 24px;
+    color: var(--meiye-logo, var(--product-accent-blue));
+}
+.wallet-topup-group-head h3 {
+    margin: 0 0 4px;
+    font-size: 21px;
+    font-weight: 600;
+}
+.wallet-topup-group-head p {
+    margin: 0;
+    color: var(--user-ink-muted);
+    font-size: 14px;
+}
+.wallet-topup-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+.wallet-topup-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 26px 22px 22px;
+    border: 1px solid var(--user-border);
+    border-radius: 24px;
+    background: linear-gradient(155deg, color-mix(in srgb, var(--meiye-logo, var(--product-accent-blue)) 9%, var(--user-surface)), var(--user-surface) 75%);
+    transition:
+        transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.24s;
+}
+.wallet-topup-card:hover {
+    transform: translateY(-4px);
+    border-color: color-mix(in srgb, var(--meiye-logo, var(--product-accent-blue)) 45%, var(--user-border));
+}
+.wallet-topup-card-head {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.wallet-topup-kind-icon {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    color: var(--meiye-logo, var(--product-accent-blue));
+    background: color-mix(in srgb, var(--meiye-logo, var(--product-accent-blue)) 10%, transparent);
+}
+.wallet-topup-kind-icon svg {
+    width: 17px;
+    height: 17px;
+}
+.wallet-topup-card-name {
+    margin: 0;
+    overflow-wrap: anywhere;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--user-ink-muted);
+}
+.wallet-topup-card-value {
+    margin-top: 24px;
+    font-size: clamp(25px, 2.1vw, 34px);
+    line-height: 1.2;
+    letter-spacing: -0.04em;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+.wallet-topup-card-description {
+    min-height: 44px;
+    margin: 14px 0;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--user-ink-muted);
+    overflow-wrap: anywhere;
+}
+.wallet-topup-card-meta {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    min-height: 26px;
+    margin-bottom: 20px;
+}
+.wallet-topup-chip {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 6px;
+    background: var(--user-surface-muted);
+    color: var(--user-ink-muted);
+    padding: 4px 8px;
+    font-size: 12px;
+}
+.wallet-topup-card-price {
+    margin-top: auto;
+    margin-bottom: 18px;
+    font-size: 28px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+.wallet-topup-purchase-actions {
+    display: grid;
+    gap: 10px;
+}
+.wallet-topup-purchase-actions .wallet-purchase {
+    width: 100%;
+    height: auto;
+    min-height: 46px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 500;
+    box-shadow: none;
+}
+.wallet-topup-purchase-actions .wallet-purchase.is-alipay {
+    background: var(--user-ink);
+    color: var(--user-page-bg);
+    border-color: transparent;
+}
+.wallet-topup-purchase-actions .wallet-purchase.is-wechat {
+    background: var(--user-surface-raised);
+    color: var(--user-ink);
+    border-color: var(--user-border-strong);
+}
+.wallet-topup-purchase-actions .wallet-purchase:disabled {
+    opacity: 0.45;
+}
+.wallet-topup-purchase-actions .wallet-purchase small {
+    display: block;
+    font-size: 12px;
+    font-weight: 400;
+}
+.wallet-topup-purchase-actions .wallet-purchase:hover:not(:disabled) {
+    border-color: var(--meiye-logo, var(--product-accent-blue));
+    color: var(--meiye-logo, var(--product-accent-blue));
+}
+.wallet-topup-card.is-unavailable {
+    opacity: 0.65;
+}
+.wallet-topup-group-empty {
+    padding: 32px;
+    border-radius: 16px;
+    background: var(--user-surface);
+    color: var(--user-ink-muted);
+}
+.wallet-topup-storage {
+    margin-bottom: 22px;
+    font-size: 14px;
+    color: var(--user-ink-muted);
+}
+.wallet-topup-storage-usage {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+.wallet-topup-storage-track {
+    display: block;
+    flex: 1;
+    height: 6px;
+    border-radius: 999px;
+    overflow: hidden;
+    background: var(--user-border);
+}
+.wallet-topup-storage-track > span {
+    display: block;
+    height: 100%;
+    background: var(--meiye-logo, var(--product-accent-blue));
+    border-radius: inherit;
+}
+.wallet-topup-storage-track.is-warn > span {
+    background: var(--status-warning);
+}
+.wallet-topup-storage-track.is-critical > span {
+    background: var(--status-error);
+}
+.wallet-topup-storage-alert {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-block: 14px;
+    color: var(--status-warning);
+}
+.wallet-topup-storage-alert.is-read-only {
+    color: var(--status-error);
+}
+.wallet-topup-storage-alert svg {
+    width: 18px;
+    flex: none;
+}
+.wallet-topup-grants {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 0;
+    font-size: 13px;
+}
+@media (max-width: 1200px) {
+    .wallet-topup-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+@media (max-width: 900px) {
+    .wallet-topup-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (max-width: 560px) {
+    .wallet-topup-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+    .wallet-topup-card {
+        padding: 22px;
+    }
+    .wallet-topup-purchase-actions {
+        grid-template-columns: 1fr 1fr;
+    }
+    .wallet-topup-card-value {
+        margin-top: 18px;
+    }
+    .wallet-topup-card-description {
+        min-height: 0;
+    }
+    .wallet-topup-card-meta:empty {
+        display: none;
+    }
+    .wallet-topup-storage-usage {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .wallet-topup-storage-track {
+        flex-basis: 100%;
+        order: 1;
+    }
+    .wallet-market-intro {
+        padding: 24px 0 28px;
+        text-align: left;
+    }
+    .wallet-market-intro h2 {
+        font-size: 28px;
+    }
+    .wallet-market-intro p {
+        font-size: 14px;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .wallet-topup-card {
+        transition: none;
+    }
+}
