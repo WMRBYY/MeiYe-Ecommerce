@@ -1,6 +1,6 @@
 <div align="center">
 
-# Mye 电商工作台
+# Mye e-commerce Agent's full process
 
 **从商品素材到上架内容，把生图、设计详情页和制作视频放进同一个工作台。**
 
@@ -49,8 +49,8 @@ Mye 是面向商品运营、内容团队和独立卖家的开源电商工作台�
 安装 Git、Docker 和 Docker Compose 后执行：
 
 ```sh
-git clone https://github.com/WMRBYY/MeiYe-Ecommerce.git
-cd MeiYe-Ecommerce
+git clone https://github.com/WMRBYY/Mye-e-commerce-Agents-full-process.git
+cd Mye-e-commerce-Agents-full-process
 docker compose up -d --build
 ```
 
@@ -87,7 +87,7 @@ docker compose up -d --build
 
 欢迎提交问题、改进建议和 Pull Request。遇到 Bug 时，请附上部署版本、相关页面、复现步骤和脱敏后的日志或截图。后续会根据社区反馈持续修复并迭代电商工作流，进度会记录在更新日志里。
 
-[反馈 Bug 或建议](https://github.com/WMRBYY/MeiYe-Ecommerce/issues/new) · [贡献指南](CONTRIBUTING.md) · [更新日志](CHANGELOG.md) · [安全报告](SECURITY.md)
+[反馈 Bug 或建议](https://github.com/WMRBYY/Mye-e-commerce-Agents-full-process/issues/new) · [贡献指南](CONTRIBUTING.md) · [更新日志](CHANGELOG.md) · [安全报告](SECURITY.md)
 
 ### 维护者与交流
 
