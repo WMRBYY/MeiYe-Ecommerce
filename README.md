@@ -54,7 +54,7 @@ cd Mye-e-commerce-Agents-full-process
 docker compose up -d --build
 ```
 
-1. 打开 [本地注册页](http://localhost:3000/register) 创建首个管理员。
+1. 打开 [本地注册页](http://localhost:3000/register) 创建首个管理员。登录后从 `/shop` 进入电商首页，顶部的「生图 / 视频」是电商工作台内的功能切换。
 2. 在 [渠道与模型](http://localhost:3000/admin/channels) 添加自己的服务地址和密钥，按需启用文本、图片和视频模型。
 3. 在 [电商 Agent 配置](http://localhost:3000/admin/ecommerce/agent) 与 [电商视频 Agent](http://localhost:3000/admin/video-agent/overview) 选择各阶段的模型，随后打开 [电商工作台](http://localhost:3000/shop)。
 4. 需要调整功能范围时，可以在 [电商功能管理](http://localhost:3000/admin/ecommerce/features) 和 [功能开放](http://localhost:3000/admin/settings/features) 保存本实例的设置。

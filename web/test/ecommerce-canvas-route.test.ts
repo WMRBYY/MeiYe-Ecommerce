@@ -20,15 +20,14 @@ describe("ecommerce canvas route isolation", () => {
         expect(router).toContain('{ path: "/shop", element: <RequireAuth>{deferred(<ShopPage />)}</RequireAuth> },');
     });
 
-    test("does not replace the creative canvas route", () => {
+    test("keeps the shared canvas editor available to the ecommerce workspace", () => {
         expect(router).toContain('{ path: "/canvas", element: <RequireAuth>{deferred(<CanvasPage />)}</RequireAuth> },');
         expect(router).toContain('path: "/canvas/:id"');
         expect(router).not.toContain('path: "/canvas", element: <RequireAuth>{deferred(<ShopCanvasPage />)}</RequireAuth>');
     });
 
-    test("keeps admin on the shared creative administration shell", () => {
-        expect(router).toContain('path: "/drama"');
-        expect(router).toContain('path: "/drama/*"');
+    test("keeps public routes on the ecommerce edition and retains the admin shell", () => {
+        expect(router).not.toMatch(/path: "\/(?:create|drama|marketing)(?:\/|\")/);
         expect(router).toContain('path: "/admin"');
         expect(router).toContain("element: <RequireAuth>{deferred(<AdminPage />)}</RequireAuth>");
         expect(router).toContain('{ path: "channels", element: <ChannelsPage /> }');
